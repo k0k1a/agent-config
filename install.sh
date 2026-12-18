@@ -3,7 +3,7 @@ set -euo pipefail
 
 root=$(cd "$(dirname "$0")" && pwd -P)
 codex_home=${CODEX_HOME:-"$HOME/.codex"}
-skills_home="$HOME/.agents/skills"
+skills_home="$HOME/.cc-switch/skills"
 
 link_config() {
     local src=$1 dest=$2
